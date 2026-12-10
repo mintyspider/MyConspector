@@ -1,11 +1,5 @@
 # Архитектура предприятий
 
-## Лекции
-
-- [1. Что такое архитектура?](./lectures/1.md)
-- [2. Модель Остервальдера](./lectures/2.md)
-- [3. Подготока к контрольной](./lectures/3.md)
-
 ## Вопросы
 
 <div class="pitem management"><div class="pdot"></div><a href="./lectures/0" class="pcard">Определения</a></div>

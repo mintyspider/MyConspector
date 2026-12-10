@@ -140,11 +140,6 @@ export const sidebar: DefaultTheme.Sidebar = {
       text: "Вопросы",
       items: getLectures("./docs/disciplines/7semester/ap/questions"),
     },
-    
-    {
-      text: "Лекции",
-      items: getLectures("./docs/disciplines/7semester/ap/lectures"),
-    },
   ],
   "/disciplines/7semester/dap": [
     {
