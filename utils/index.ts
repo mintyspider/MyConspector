@@ -34,27 +34,36 @@ export const getLectures = (path: string): DefaultTheme.SidebarItem[] => {
 };
 
 export const getNotes = (path: string): DefaultTheme.SidebarItem[] => {
-  const lectures = readdirSync(path)
-    .filter(file => file.endsWith(".md"))
-    .sort(); // Простая сортировка по имени файла
+  const lectures = readdirSync(path).filter(file => file.endsWith(".md"));
 
-  const items: DefaultTheme.SidebarItem[] = [];
+  const items = lectures
+    .map(file => {
+      const content = readFileSync(`${path}/${file}`, "utf-8");
+      const firstLine = content.split("\n")[0];
 
-  for (const file of lectures) {
-    const content = readFileSync(`${path}/${file}`, "utf-8");
-    const firstLine = content.split("\n")[0];
+      if (!firstLine.startsWith("# ")) return null;
 
-    // Ищем первый заголовок H1 (начинается с # и пробела)
-    if (firstLine.startsWith("# ")) {
       const title = firstLine.substring(2).trim();
       const fileName = file.replace(".md", "");
 
-      items.push({
+      // Ищем номер в начале заголовка: "# 1. ...", "# 12. ...", "# 3 ..."
+      const match = title.match(/^(\d+)\.?\s+/);
+      const order = match ? parseInt(match[1], 10) : Infinity;
+
+      return {
         text: title,
         link: `${path.split("./docs")[1]}/${fileName}`,
-      });
-    }
-  }
+        order,
+      };
+    })
+    .filter((item): item is NonNullable<typeof item> => item !== null)
+    .sort((a, b) => {
+      // Сначала по числу (заголовки без номера — в конце)
+      if (a.order !== b.order) return a.order - b.order;
+      // При равных числах — по алфавиту
+      return a.text.localeCompare(b.text, "ru");
+    });
 
-  return items;
+  // Убираем служебное поле order перед возвратом
+  return items.map(({ order, ...rest }) => rest);
 };
