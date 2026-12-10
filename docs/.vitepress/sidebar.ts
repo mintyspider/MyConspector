@@ -138,7 +138,7 @@ export const sidebar: DefaultTheme.Sidebar = {
     },
     {
       text: "Вопросы",
-      items: getLectures("./docs/disciplines/7semester/ap/questions"),
+      items: getNotes("./docs/disciplines/7semester/ap/questions"),
     },
   ],
   "/disciplines/7semester/dap": [
