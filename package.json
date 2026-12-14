@@ -13,6 +13,9 @@
     "url": "https://github.com/mintyspider/MyConspector/issues"
   },
   "homepage": "https://github.com/mintyspider/MyConspector#readme",
+  "engines": {
+    "node": ">=26"
+  },
   "scripts": {
     "dev": "vitepress dev docs",
     "docs:build": "vitepress build docs",
@@ -21,13 +24,13 @@
     "lint:fix": "eslint . --fix"
   },
   "dependencies": {
-    "@mdit/plugin-katex": "^0.23.1",
-    "katex": "^0.16.22",
+    "@mdit/plugin-katex": "^1.2.1",
+    "katex": "^0.19.1",
     "markdown-it-mathjax3": "^4.3.2"
   },
   "devDependencies": {
     "@eslint/js": "^10.0.1",
-    "@types/node": "^22.0.0",
+    "@types/node": "^26.0.0",
     "eslint": "^10.11.0",
     "typescript": "^5.6.0",
     "typescript-eslint": "^8.70.1",
