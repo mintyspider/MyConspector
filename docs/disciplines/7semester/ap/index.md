@@ -4,7 +4,7 @@
 
 <div class="pitem management"><div class="pdot"></div><a href="./questions/1" class="pcard">Определения</a></div>
 <div class="pitem management"><div class="pdot">1</div><a href="./questions/2" class="pcard">Дайте определение архитектуры предприятия (Enterprise Architecture). В чем ее ценность и цели для современной организации? Чем архитектура предприятия отличается от архитектуры отдельной системы?</a></div>
-<div class="pitem"><div class="pdot">2</div><a href="./questions/3" class="pcard">Сравните метамоджель Захмана и TOGAF по назначению, структуре и области применения. В чем сильные и слабые стороны каждой?</a></div>
+<div class="pitem"><div class="pdot">2</div><a href="./questions/3" class="pcard">Сравните метамодель Захмана и TOGAF по назначению, структуре и области применения. В чем сильные и слабые стороны каждой?</a></div>
 <div class="pitem management"><div class="pdot">3</div><a href="./questions/4" class="pcard">Раскройте суть и взаимосвязь ключевых доменов архитектуры предприятия: бизнес-архитектура, архитектура данных, архитектура приложений, технологическая архитектура. Приведите пример элемента каждого домена.</a></div>
 <div class="pitem management"><div class="pdot">4</div><a href="./questions/5" class="pcard">Опишите состав модели А. Остервальдера. Как еще блоки отображаются на элементы ArchiMate?</a></div>
 <div class="pitem management"><div class="pdot">5</div><a href="./questions/6" class="pcard">Опишите структуру и назначение стандарта TOGAF. Какие компоненты входят в фреймворк помимо ADM?</a></div>
